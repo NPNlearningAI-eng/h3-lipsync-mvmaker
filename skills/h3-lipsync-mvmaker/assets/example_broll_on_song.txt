@@ -1,0 +1,44 @@
+Facial Realism: Create a photorealistic 10-second horizontal 16:9 cinematic video with an f/2.0 aperture look and shallow depth of field.
+
+subject_definitions:
+<Picture 1> is the opening keyframe of [Shot 1]: the platinum-blonde girl in a Slytherin robe and the black-haired boy with round glasses in a Gryffindor robe sitting side by side on a snowy stone balustrade high on a gothic castle at night, she looks up at the sky with her lips parted, he looks at her with a soft smile, her long hair and the green-lined robe blowing toward screen-left, his red-lined robe at the lower right, a glowing leaded window behind him, castle towers, warm city lights and a bright full moon in a cloudy sky at the upper left, snow falling.
+<Picture 2> is the opening keyframe of [Shot 2]: inside a candlelit castle library at night, the boy seen from behind at screen-left, his face turned away from the camera, and the platinum-blonde girl facing him at center-right in a long black silk robe tied at the waist, one hand on her hip and the other resting on a desk, smiling at him, a candelabra and books on the desk, bookshelves, a carved chair and a tall leaded window with snowy light at screen-right.
+<Subject 1> is the girl in <Picture 1> and <Picture 2>, defined by two character sheets of this one person. In [Shot 1] she follows the third reference image, which shows her in several views in the Slytherin robe, white shirt, green-and-silver tie and green tartan skirt, with her long ash-blonde hair half-up and braided at the back: preserve her face, hair and robe. In [Shot 2] she follows the fourth reference image, which shows her in several views with long ash-blonde hair and soft side-swept bangs and silver hoop earrings: preserve her face, bangs, hair and hoop earrings, while her clothes are the black silk robe of <Picture 2>. Her earrings in [Shot 1] stay as in <Picture 1>.
+<Subject 2> is the boy in <Picture 1> and <Picture 2>, defined by his character sheet, the fifth reference image, which shows this one person in several views: preserve his face, messy black hair, round glasses and lightning-shaped scar; his clothes are as in each keyframe.
+<Audio 1> is the recording of the final-chorus line, with the lead vocal and the full band, ending on a long held note, about 9.5 seconds long; it is the soundtrack and governs the timing and the mood of the scene. Nobody in the video sings.
+The whole video keeps the color grade, contrast and saturation of <Picture 1> in [Shot 1] and of <Picture 2> in [Shot 2], with soft highlight roll-off.
+
+summary:
+[keyframe completion + reference generation + audio reuse] A 10-second romantic cinematic clip in two shots, timed to the soundtrack of <Audio 1>, with no singing on screen. [Shot 1] starts from <Picture 1>: the two of them sit on the snowy balustrade, she gazing up at the stars, he gazing at her with a smile, while a drone camera rises in a half arc in front of them toward screen-right and tilts up from them to the moonlit, starry night sky through thick falling snow. At 00:05.800 a hard cut to [Shot 2] starts from <Picture 2>: in the candlelit library, she steps up to him and gently straightens his tie while he stands still, seen from behind him, as the camera trucks from screen-right to screen-left.
+
+retention_analysis:
+<Picture 1> (appears in [Shot 1]): partially_preserved - preserve both of them, their poses, faces, robes, the balustrade, the window, the towers, the city lights, the moon and the lighting at the first frame; the viewpoint changes through the rising arc and the tilt up to the sky.
+<Picture 2> (appears in [Shot 2]): partially_preserved - preserve the library, the candles, the books, the window, the chair, his back view, her face, her black silk robe and the lighting; the viewpoint shifts through the truck.
+<Subject 1> (appears in [Shot 1], [Shot 2]): fully_preserved - face and hair from the third reference image in [Shot 1] and from the fourth reference image in [Shot 2], clothes as in each keyframe; take nothing from the sheets' layout, panels, white background, boots, socks or suspenders.
+<Subject 2> (appears in [Shot 1], [Shot 2]): fully_preserved - face, hair, glasses and scar from the sheet, clothes as in each keyframe; in [Shot 2] his face stays turned away from the camera; take nothing from the sheet's layout, panels or white background.
+<Audio 1>: fully_copy - the complete recording at its original speed and timing, used as the soundtrack.
+
+detailed_description:
+[Shot 1] Begin directly from <Picture 1>, with the camera already moving at the very first frame. Nobody sings; their lips stay softly closed or slightly parted.
+
+<Subject 1> sits on the balustrade gazing up at the stars, her face lifted, her eyes wide and shining, her lips slightly parted in wonder, a soft smile growing slowly. <Subject 2> sits beside her, turned toward her, looking at her with a warm, quiet smile, his eyes never leaving her face; at 00:03.000 he leans a little closer to her. A steady wind blows from screen-right toward screen-left: her long hair streams toward screen-left as one connected, flowing mass, with continuous soft waves along its whole length from the roots to the tips, and the green-lined robe billows and ripples toward screen-left, snow sliding off its folds; his hair and the edge of his robe stir in the same wind.
+
+The camera moves like a drone in one continuous, smooth, unbroken move at one even speed from the very first frame: it travels in a half arc in front of them toward screen-right while rising higher at the same time, so the two of them turn slowly below it and grow smaller in the frame, the castle towers and the warm city lights spreading out around them. As it rises, the camera tilts up gradually from the two of them toward the night sky: by 00:03.500 they are at the bottom of the frame with the moon and the towers above them, and at 00:05.300 the camera is looking up into the open night sky, the bright full moon glowing through drifting clouds and countless stars shining, the tops of the towers at the bottom edge of the frame. It holds that view until the cut.
+
+Thick snow falls through the whole shot, and as the camera rises it passes through dense snow in the foreground: large, soft, blurred flakes drifting close past the lens, clear flakes swirling around the two of them, and fine snow sparkling against the moonlit sky. The window behind them glows warmly, the city lights twinkle, and the moonlight rims the clouds with silver.
+
+[Shot 2] At 00:05.800, right as the final line begins, the camera cuts to <Picture 2>, with the camera already moving at the first frame of the shot. Nobody sings.
+
+<Subject 2> stands still the whole time with his back to the camera at screen-left, his face turned away from the camera toward her, only the back of his head, the edge of his glasses and his shoulders visible, his arms relaxed at his sides.
+
+<Subject 1> takes her hand off her hip and pushes gently off the desk, and walks slowly toward him in two soft steps, her black silk robe swaying and catching the candlelight, a playful, tender smile on her lips, her eyes on his. By 00:07.300 she stands close in front of him, and she raises both hands to his collar and slowly straightens his tie: her fingers take the knot, slide it up gently and smooth the tie down his chest, then she tidies his collar with a light touch. At 00:08.800 she looks up into his face with a soft, affectionate smile and rests her hands on his chest for a moment, and holds that until the last frame. Her long hair falls softly over her shoulder as she moves.
+
+The camera trucks slowly sideways from screen-right to screen-left at one even speed, like a smooth slider, one continuous unbroken move that starts at the very first frame of the shot, his dark back sliding across the foreground at screen-left while she stays visible beside him, her face in the warm candlelight and in sharp focus. It arrives at 00:09.000 and holds that framing until the last frame.
+
+The candle flames flicker softly, their warm light glowing on her face and on the books, the pale snowy light from the tall window falls across the room from screen-right, dust motes float in the light, and snow drifts past the window outside.
+
+overall_soundscape:
+Use <Audio 1> as the complete copied track, preserving the original vocal timing, phrasing and the band's music as the soundtrack.
+
+non_diegetic_music:
+N/A

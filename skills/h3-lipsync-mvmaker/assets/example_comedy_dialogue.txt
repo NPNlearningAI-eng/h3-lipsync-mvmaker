@@ -1,0 +1,40 @@
+=== FINALE v2 · FILLER (comedy, standalone) · "I'm not dead" - 158 frames (6.58 s), no audio input ===
+For a separate short post. Happens right after his scream, in his golden-haired form, while he points his wand.
+Images to load, in this order: 1 = the K6 keyframe (golden-haired, glaring, wand out toward screen-left, her head on his shoulder), 2 = the Harry sheet, 3 = the Malfoy sheet.
+K6 is used as a reference for the two of them, their clothes, the place and the light; neither shot copies its camera angle.
+Two shots: [Shot 1] 0.0-2.8 high angle down onto her face against his chest: she opens her eyes, looks up, deadpan: "Harry, I'm not dead. You're deafening me." -> [Shot 2] 2.8-6.58 low reverse angle, her head soft in the foreground: he glares, then his face drops, he snaps his head down to her: "S-sorry... I... I thought..."
+Dialogue in English to match the rest of the finale. Vietnamese version, if you prefer it: [Shot 1] "Harry, tớ chưa chết. Cậu gào điếc cả tai." / [Shot 2] "X-xin lỗi... tớ... tớ tưởng..." (put it inside <d>[Vietnamese] ...</d>).
+
+Facial Realism: Create a photorealistic 6.5-second horizontal 16:9 cinematic video with an f/2.0 aperture look and shallow depth of field.
+
+subject_definitions:
+<Picture 1> is the reference for both shots: on the ruined stone bridge at night among rubble, small fires and a ruined gothic arcade, the young man with messy, tousled golden-blond hair, round glasses, dirt on his face and a fierce scowl with bared clenched teeth sits on the ground, his right arm stretched out toward screen-left holding his wand with a small golden glow at its tip, his left arm around the young woman; she leans against his left shoulder and chest with her eyes closed, her long ash-blonde hair falling over her shoulder, ornate drop earrings, a small cut on her cheek. He wears a torn, dusty cream shirt and a loosened scarlet-and-gold striped tie; she wears a dusty, torn white shirt, dark suspenders, a green-and-silver striped tie and a dark skirt. Dark night light, warm orange firelight, a little gold light from the wand tip. Take the two of them, their clothes, the place and the light from it; the camera angles are new, as described.
+<Subject 1> is the young man, defined by his character sheet, the second reference image, which shows this one person in several views: preserve his face, green eyes, round glasses and the thin lightning-shaped scar on his forehead; his hair is the messy golden-blond hair of <Picture 1>; his clothes and dirt are as in <Picture 1>.
+<Subject 2> is the young woman, defined by her character sheet, the third reference image: preserve her face, eyes and long ash-blonde hair; her earrings, clothes and the small cut on her cheek are as in <Picture 1>.
+Both are young adults in their early twenties.
+The whole video keeps the color grade, contrast and saturation of <Picture 1>: dark night with warm orange firelight, with soft highlight roll-off.
+
+summary:
+[reference generation] A 6.5-second comic beat in two shots on the ruined bridge at night. [Shot 1]: a high angle looking down onto the young woman's face resting against his chest; she opens her eyes, looks up at him and says flatly, "Harry, I'm not dead. You're deafening me." At 00:02.800 a hard cut to [Shot 2], a low angle looking up at him past her head in the foreground: he is glaring fiercely with his wand out, then his face drops all at once, he snaps his head down to look at her, his eyes round, and stammers, "S-sorry... I... I thought..."
+
+retention_analysis:
+<Picture 1> (appears in [Shot 1], [Shot 2]): attribute_transfer - the two of them, his golden-blond hair, their clothes, dirt and injuries, the wand, the ruined bridge, the fires and the night light; take nothing of its camera angle or framing.
+<Subject 1> (appears in [Shot 1], [Shot 2]): fully_preserved - face, eyes, glasses and scar from the sheet, golden-blond hair and clothes as in <Picture 1>; take nothing from the sheet's layout, panels, white background, black hair or clean uniform.
+<Subject 2> (appears in [Shot 1], [Shot 2]): fully_preserved - face, eyes and hair from the sheet, earrings and clothes as in <Picture 1>; take nothing from the sheet's layout, panels, white background or other outfits.
+
+detailed_description:
+[Shot 1] A close-up from a high angle, the camera above his left shoulder looking down onto <Subject 2>'s face as it rests against his chest, her cheek on his torn shirt beside his striped tie, his arm around her shoulders at the edge of the frame, her long ash-blonde hair spread over his shirt, her earring catching the firelight. The camera holds almost still with a tiny drift.
+
+At the first frame her eyes are closed, as if unconscious. At 00:00.400 her eyes open, slowly and flatly, and she rolls them up to look at his face above the camera, unimpressed; one brow twitches, she winces a little as if her ears are ringing. At 00:00.900 she speaks, dry and deadpan, without lifting her head: <d>[English, British accent] Harry, I'm not dead. You're deafening me.</d> She finishes at 00:02.500 and keeps looking up at him with a flat, tired stare until the cut.
+
+[Shot 2] At 00:02.800 the camera cuts to a low angle looking up at <Subject 1> from just below and in front of her: her head is in the near foreground at the bottom of the frame, nestled against his chest, softly out of focus, a blur of ash-blonde hair; above her, in sharp focus, his face and shoulders against the dark sky, his right arm stretched out toward screen-left with the wand glowing gold at its tip.
+
+At the first frame of the shot he glares fiercely straight ahead at his enemy, exactly the scowl of <Picture 1>: brows crushed down, eyes burning, teeth bared and clenched. At 00:03.400 the scowl drops all at once: his brows shoot up, his eyes go wide and round behind his glasses, his jaw falls open, and he snaps his head down to look at her. At 00:03.900 he stammers, flustered and guilty, his voice suddenly small: <d>[English, British accent] S-sorry... I... I thought...</d> The line trails off by 00:05.700. While he speaks, his wand arm sags slowly lower, the golden glow at the tip sputtering out, and he blinks at her twice, awkward and embarrassed, holding that sheepish wide-eyed look until the last frame.
+
+The camera holds the low angle with a very slow push-in toward his face at one even speed from the first frame of the shot to the last frame.
+
+overall_soundscape:
+A quiet moment on a ruined bridge at night after a huge scream: a faint ringing in the air, the soft crackle of small fires, a low wind; in [Shot 1] her dry, flat voice close to the camera; in [Shot 2] the low hum of the glowing wand tip, then his small, stammering voice, the wand's glow fizzling out with a tiny sputter.
+
+non_diegetic_music:
+N/A

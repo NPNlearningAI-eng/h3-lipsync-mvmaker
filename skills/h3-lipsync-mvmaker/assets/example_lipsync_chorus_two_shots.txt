@@ -1,0 +1,38 @@
+Create a photorealistic 6.5-second horizontal 16:9 live concert video with an f/2.8 aperture look and shallow depth of field.
+
+subject_definitions:
+<Picture 1> is the opening keyframe of [Shot 1]: a wide side view of the platinum-blonde singer walking toward screen-right along the crossbar at the far end of the T-shaped stone stage, singing into a black microphone in her left hand, the packed courtyard crowd with glowing lightsticks and phone lights below and behind her, a white spotlight beam through haze, the snowy Gothic castle at the upper right, heavy snow.
+<Picture 2> is the opening keyframe of [Shot 2] at the 00:02.950 mark: a closer medium shot of the singer walking toward the lower right of the frame on the stage, singing with a smile, the microphone in her left hand, stone pillars, lanterns and string lights at screen-left, the cheering crowd with red lightsticks at screen-right, a white searchlight beam through haze, the snowy castle behind, heavy snow.
+<Subject 1> is the singer in <Picture 1> and <Picture 2>, defined by her character sheet, the third reference image, which shows this one person in several views: preserve her face, long platinum-blonde half-up twisted hair, emerald teardrop drop earrings in gold settings, white school shirt with rolled sleeves, loosened green-and-silver striped tie, pleated dark green tartan skirt, black knee socks and black loafers.
+<Audio 1> is the isolated lead-vocal recording of this chorus line, about 6.1 seconds long, governing the singer's vocal performance, phrasing and timing.
+The whole video keeps the color grade, contrast and saturation of <Picture 1> and <Picture 2>, with soft highlight roll-off.
+
+summary:
+[keyframe completion + reference generation + audio reuse] A 6.5-second live performance in two shots. The singer walks along the stage singing in sync with <Audio 1>: first a wide tracking shot following her across the end of the T-shaped stage, then a cut to a closer shot as she walks toward the camera while it moves back ahead of her. The crowd cheers wildly and the stage lights sweep in rhythm.
+
+retention_analysis:
+<Picture 1> (appears in [Shot 1]): partially_preserved - preserve the wide side-view composition, her walking pose, the stage, crowd, lights, castle and snow at the start of [Shot 1]; the camera tracks with her.
+<Picture 2> (appears in [Shot 2]): partially_preserved - preserve the closer framing, her pose, the pillars, lanterns, crowd, lights and snow at the start of [Shot 2]; the camera moves back as she walks.
+<Subject 1> (appears in [Shot 1], [Shot 2]): fully_preserved - face, hair, earrings and costume from the sheet; take nothing from the sheet's layout, panels or white background.
+<Audio 1>: fully_copy - the complete vocal recording at its original speed and timing.
+
+detailed_description:
+Following the original timing of <Audio 1>, <Subject 1> (S1) sings across both shots with a bright, warm, projected voice:
+<d>[Vietnamese] Đêm khuya thanh vắng chỉ mình tôi ở đó. Để cho sương gió vây quanh tâm hồn.</d>
+Her lips, jaw and cheeks follow the recorded performance syllable by syllable whenever her face is visible, her jaw opening on "khuya", "vắng" and "gió", her lips rounding on "đó", "sương", "quanh" and "hồn".
+
+[Shot 1] Begin directly from <Picture 1>, with the camera already moving at the very first frame. She sings "Đêm khuya thanh vắng chỉ mình tôi ở đó" from 00:00.150 while she walks steadily toward screen-right along the crossbar of the stage, in a relaxed, confident stride with one step on each beat at 00:00.160, 00:00.930, 00:01.700 and 00:02.470, her free right arm swinging naturally, her head turning a little toward the crowd as she sings. The camera tracks sideways toward screen-right alongside her at the same walking speed, at stage-floor height and parallel to her path, keeping her near the center of the frame the whole time, so the crowd and the stone tiers behind her slide steadily toward screen-left with deep parallax. Her long hair trails back toward screen-left behind her in the wind as one connected, flowing mass, rippling softly with every step.
+
+[Shot 2] At 00:02.950, the camera cuts to <Picture 2>: a closer medium shot of her walking toward the lower right of the frame. She sings "Để cho sương gió vây quanh tâm hồn" from 00:03.050, smiling as she sings, her eyes sweeping across the crowd at screen-right, her free right hand opening toward them on "vây quanh tâm hồn". She keeps walking toward the camera and screen-right with one step on each beat at 00:03.240, 00:04.000, 00:04.770 and 00:05.540, and the camera moves back and slightly toward screen-right ahead of her at her walking speed, keeping her in the same place in the frame, her face sharp, the stone pillars, lanterns and string lights at screen-left gliding past. After the last note ends at 00:05.800 she finishes her stride with a bright closed-mouth smile toward the crowd.
+
+The stage lights work like a real concert lighting rig the whole time, moving in rhythm with the music: several white and pale-blue searchlight beams from the rooftops and towers sweep slowly across the haze above the crowd, crossing each other and swinging from side to side on the beats; red and green moving beams chase each other across the courtyard; a bright follow-spot stays on the singer, wrapping her hair in a glowing rim; the beams catch the falling snow and the drifting haze as they pass.
+
+The crowd is wildly alive in both shots: hundreds of students in white shirts, house ties, robes, scarves and fur-trimmed coats packed along the stage, cheering with their mouths open, laughing, singing along, jumping, reaching toward her. Their red, green and white lightsticks wave from side to side together on every beat and phone flashlights shine up at her. Every face in the crowd is turned toward her and their eyes track her as she moves. In [Shot 1], the people at screen-right, ahead of her, look toward screen-left at her as she approaches; as she passes in front of them, their heads turn with her, and the people at screen-left, behind her, look toward screen-right after her, turning their heads to follow her as she walks away. Their arms, phones and lightsticks point at her and follow her along the stage. In [Shot 2], the crowd at screen-right looks up at her, reaching toward her as she comes their way.
+
+Heavy snowfall keeps the same thick density for the entire video, from the first frame to the last, with new flakes falling in from the top of the frame all the time, large soft flakes drifting close past the lens and fine flakes glittering in the moving light beams. The wet stone stage floor reflects the lights, the lightsticks and her silhouette.
+
+overall_soundscape:
+Use <Audio 1> as the complete copied vocal track, preserving the original vocal timing, breaths and phrasing.
+
+non_diegetic_music:
+N/A

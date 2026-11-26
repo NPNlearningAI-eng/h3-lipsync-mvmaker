@@ -1,0 +1,56 @@
+Facial Realism: Create a photorealistic 7-second horizontal 16:9 live concert video with an f/2.0 aperture look and shallow depth of field.
+
+subject_definitions:
+<Picture 1> is the opening keyframe of [Shot 1]: a close-up of the platinum-blonde singer, her face turned slightly toward screen-left, her eyes soft and looking toward the lens, both hands wrapped around a black cordless microphone that sits in the clip of its stand, crimson velvet curtain at screen-left and snowy night with warm lantern bokeh at screen-right.
+<Picture 2> is the keyframe of the same [Shot 1] at the 00:04.300 mark: the singer has pulled the microphone out of the clip and turned her face toward screen-right, holding the microphone at her lips in her left hand on the screen-right side, her right hand on the screen-left side gripping the shaft of the stand with its empty clip at the top, her mouth open on the word "nên", her hair flowing back toward screen-left.
+<Picture 3> is the opening keyframe of [Shot 2]: the black-bob keyboardist in Slytherin robes standing at a black keyboard at the side of the stage, seen from the side, smiling with her eyes lowered to the keys, both hands on the keys, a boom microphone in front of her, a lantern on the stone wall at screen-left, the snowy crowd and coloured stage beams beyond.
+<Subject 1> is the singer in <Picture 1> and <Picture 2>, defined by her character sheet, the fourth reference image, which shows this one person in several views: preserve her face, long platinum-blonde half-up twisted hair, emerald teardrop drop earrings in gold settings, white school shirt with rolled sleeves and loosened green-and-silver striped tie.
+<Subject 2> is the keyboardist in <Picture 3>, defined by her character sheet, the fifth reference image, which shows this one person in several views: black bob, freckles, Slytherin robes, green-and-silver tie, black keyboard.
+<Audio 1> is the recording of this verse line with her lead vocal clearly in front and the band's music underneath, followed by a fast piano run leading into the chorus, about 6.7 seconds long, governing the singer's vocal performance, phrasing and timing, the groove of the music and the timing of the piano run.
+The microphone is a black cordless handheld microphone, one compact solid piece.
+The whole video keeps the color grade, contrast and saturation of <Picture 1> in [Shot 1] and of <Picture 3> in [Shot 2], with soft highlight roll-off.
+
+summary:
+[keyframe completion + reference generation + audio reuse] A 7-second live performance clip in two shots, the last line of the verse building toward the chorus. [Shot 1] starts from <Picture 1>: the singer sings into the microphone in its stand in sync with <Audio 1>, her shoulders and head swaying lightly on the beats; during "cơn mưa qua" the warm light slides from screen-right to screen-left and the camera begins to pull back; on "làm giá băng" she lifts the microphone out of the stand and turns toward screen-right as the camera arrives at the framing of <Picture 2> on "băng"; she is in the pose of <Picture 2> on the word "nên", then sings the rest of the line with rising energy while the snowfall thickens. At 00:06.000 a hard cut to [Shot 2] shows the keyboardist of <Picture 3> playing the fast piano run into the chorus.
+
+retention_analysis:
+<Picture 1> (appears in [Shot 1]): partially_preserved - preserve the opening framing, pose, hand grip, microphone, stand, curtain, background and lighting at the first frame.
+<Picture 2> (appears in [Shot 1]): partially_preserved - preserve her pose, face direction, both hand positions, the empty clip and the framing at 00:04.300; the action continues after this mark.
+<Picture 3> (appears in [Shot 2]): partially_preserved - preserve the composition, her pose, the keyboard, boom microphone, lantern, crowd, stage beams and lighting from the cut.
+<Subject 1> (appears in [Shot 1]): fully_preserved - face, hair, earrings and costume from the sheet; take nothing from the sheet's layout, panels or white background.
+<Subject 2> (appears in [Shot 2]): fully_preserved - face, hair, robes and keyboard from the sheet; sheet layout excluded.
+<Audio 1>: fully_copy - the complete recording at its original speed and timing.
+
+detailed_description:
+[Shot 1] Begin directly from <Picture 1>, with the camera already moving at the very first frame.
+
+Following the original timing of <Audio 1>, <Subject 1> (S1) sings the complete line with a warm voice that grows stronger toward the end, starting at 00:00.400:
+<d>[Vietnamese] Đợi chờ mình anh dưới cơn mưa qua làm giá băng, nên lòng tôi xiết lại.</d>
+
+She sings "Đợi chờ mình anh dưới cơn mưa qua làm giá băng" as one continuous phrase in a single breath, exactly as in <Audio 1>, "mưa qua" flowing straight on into "làm giá băng" with her lips still open. Only at the comma after "băng", at 00:04.000, she catches a quick small breath through parted lips, then sings on from 00:04.300.
+
+Her lips, jaw and cheeks follow the recorded performance syllable by syllable, each word clearly shaped: her jaw opens on the vowels of "chờ", "anh", "mưa" and "qua". She sings "làm giá băng" as three separate, clearly shaped syllables: her jaw opens on "làm" at 00:03.300, her lips spread wide and her teeth show on "giá" at 00:03.500, and her mouth opens round on "băng" at 00:03.700; it opens again clearly on "nên" at 00:04.300 as in <Picture 2>, her lips round on "lòng" and "tôi", and on the final word "lại" her mouth opens wide and holds the note until it fades.
+
+From the first frame to 00:02.900, during "Đợi chờ mình anh dưới cơn mưa", she sings into the microphone in its clip, both hands wrapped around it, her eyes soft and half-lidded. The grille stays slightly below her lips, so her mouth and jaw remain clearly visible to the camera.
+
+Her body moves gently with the beat of the music, separate from her singing, small and calm. Her legs and hips stay steady. Only her shoulders sway softly from side to side in short, small movements, and her head sways lightly with them, a small natural tilt toward one shoulder and then the other, loose and relaxed. The beats land on "chờ" at 00:00.950, "anh" at 00:01.700, "cơn" at 00:02.150, "qua" at 00:02.900, "làm" at 00:03.300 and "băng" at 00:03.700: on each of these her shoulders shift a little to the other side and her head tilts with them. Her face stays at the same height close to the microphone the whole time, her lips staying near the grille.
+
+The pull of the microphone happens in clear steps. At 00:02.900, on "qua", her left hand on the screen-right side closes firmly around the microphone body while her right hand slides off it. At 00:03.300, on "làm", she lifts the microphone up and out of the clip with her left hand in one smooth, confident motion, keeping the grille just below her lips so her mouth stays clearly visible as she sings "giá"; only after it has left the clip does her right hand drop onto the shaft of the stand below the empty clip and tilt the stand a little toward screen-left. From 00:03.300 to 00:03.900, during "làm giá băng", her head and shoulders turn from screen-left toward screen-right in one smooth turn, her left hand carrying the microphone with her lips, and through the breath after "băng" she settles into the new pose. At 00:04.300, on the word "nên", she is in exactly the pose of <Picture 2>: her face toward screen-right, the microphone at her lips, her mouth open, her right hand gripping the shaft at screen-left, the empty clip standing clearly visible at the top of the stand.
+
+After that mark she keeps both hands in these places and her energy rises. During "nên lòng tôi xiết lại" her chin lifts, her eyes open brightly and the corners of her mouth lift between the words, and her body begins to move to the music.
+
+The camera pulls straight back at her eye level in one continuous unbroken move. From the very first frame it drifts back very slowly on the close-up of <Picture 1>. From 00:02.150, on "cơn", it pulls back faster and smoothly, the curtain and the snowy night opening up around her as she turns, and at 00:03.700, exactly on "băng", it arrives at the chest-up framing of <Picture 2>, with the top of the stand and its empty clip at screen-left. It holds that framing perfectly still from 00:03.700 until the cut. Her face holds sharp focus throughout.
+
+The light changes side smoothly during the line. From the first frame to 00:02.150, a warm backlight from screen-right shines on her hair and on the screen-right side of her face, as in <Picture 1>. During "cơn mưa qua", from 00:02.150 to 00:02.900, that screen-right light slowly fades out, and a warm light from screen-left slowly rises, so the glow moves gradually across her hair and face from screen-right to screen-left. From 00:03.300 it is fully a warm rim light from screen-left on her hair and the screen-left edge of her face, exactly as in <Picture 2>, and it stays that way to the cut.
+
+Her hair responds to her body: as she turns, the whole soft mass of her hair swings around behind her with a slight delay, and from 00:04.300 the wind from screen-right blows it back toward screen-left as one connected, flowing mass, with continuous soft waves travelling along its whole length from the roots to the tips, the ends trailing and swaying, the shape changing smoothly all the time.
+
+The snowfall grows steadily across the whole shot. It opens as steady snow with soft flakes drifting past. By 00:04.300 it is falling clearly across the frame, and by 00:06.000 it is a thick, dense snowfall filling the whole frame: many large soft out-of-focus flakes drifting close past the lens, clear flakes falling in front of the crimson curtain, and fine snow in the night beyond, new flakes falling in all the time. Warm lantern bokeh shimmers through the falling snow.
+
+[Shot 2] At 00:06.000, right after the final note of "lại" fades, the camera cuts to <Picture 3>. <Subject 2> plays the fast piano run of <Audio 1> leading into the chorus: her right hand runs quickly along the keys toward the far end of the keyboard at screen-right, her fingers rippling across them note by note, her left hand pressing a chord, her shoulders lifting with the run and her head nodding on the last notes, her lips closed in a bright smile. The camera pushes in slowly toward her hands and face, one even move, until the last frame. Snow falls clearly across the frame at the same thick density, the lantern flame flickers, the coloured stage beams sweep slowly through the snow above the crowd, and the crowd beyond sways and cheers in soft focus.
+
+overall_soundscape:
+Use <Audio 1> as the complete copied track, preserving the original vocal timing, breaths, phrasing and the piano run.
+
+non_diegetic_music:
+N/A

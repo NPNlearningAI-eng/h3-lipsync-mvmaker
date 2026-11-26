@@ -1,0 +1,54 @@
+=== FINALE v2 · BRIDGE S5 · He powers up into the golden form - 192 frames (8.0 s), no audio input ===
+Images to load, in this order: 1 = K5A (dark hair, head thrown back screaming, holding her against his shoulder), 2 = K5B (golden spiked hair, golden fire rising, floating rocks, gold lightning), 3 = the Harry sheet, 4 = the Malfoy sheet.
+K5A is the first frame and K5B is the last frame (00:07.900). Both share the same framing and background, so the end anchor is safe.
+Power-up order: scream -> the ground trembles, camera shake -> gold lightning strikes down around them -> his eyes flicker gold -> a crackle of gold electricity runs down his arm to his fist and vanishes -> more small arcs pop around his body -> his black hair starts to rise -> golden fire rises straight up from the ground, rocks lift -> an unseen shockwave blasts dust into the lens -> his arms swell -> his hair turns gold and the golden fire surges into K5B.
+Duration: 8 s so each step gets its own moment; for a faster cut use 175 frames and move every mark after 00:02.000 earlier by about 0.6 s.
+
+Facial Realism: Create a photorealistic 8-second horizontal 16:9 cinematic video with an f/2.0 aperture look and shallow depth of field.
+
+subject_definitions:
+<Picture 1> is the first frame of [Shot 1]: a low-angle medium shot from the front at sitting height on a wet, cracked stone bridge among scattered rubble at night; the young man with messy black hair and round glasses sits slightly left of center, his right knee raised, his right fist clenched on his knee, his left arm wrapped around the young woman's shoulders; his head is thrown back and he screams up at the sky, his mouth wide open, his eyes squeezed shut; torn, dusty cream shirt, loosened scarlet-and-gold striped tie, dark trousers, lace-up boots; the young woman with long ash-blonde hair sits limp beside him at screen-right, her head resting on his shoulder, her eyes closed, unconscious, a dusty white shirt, dark suspenders, a green-and-silver striped tie, a dark skirt and black knee socks; behind them a ruined gothic stone arcade with broken arches at screen-right, a dark castle spire at screen-left, small fires, smoke and a dark stormy sky.
+<Picture 2> is the last frame of [Shot 1], at 00:07.900: the same framing; his hair is now bright glowing golden-blond and stands straight up in stiff, sharp spikes like flames; a tall column of transparent golden fire rises from the ground around them; jagged gold lightning arcs around them down to the stones; chunks of rubble float in the air at different heights; his right fist is raised and clenched, his arm swollen with effort; he still roars at the sky with his eyes squeezed shut; her long hair lifts upward in the rising wind and glows gold; the whole scene is lit warm gold from below.
+<Subject 1> is the young man, defined by his character sheet, the third reference image, which shows this one person in several views: preserve his face, round glasses and the thin lightning-shaped scar on his forehead; his clothes and dirt are as in <Picture 1>; his hair is black at the start and golden at the end, as described.
+<Subject 2> is the young woman, defined by her character sheet, the fourth reference image: preserve her face and long ash-blonde hair; her clothes are as in <Picture 1>.
+His power is a physical golden energy: transparent golden fire that rises like heat from the ground, rippling the air, carrying glowing gold dust upward, and jagged bolts and thin crawling threads of gold electricity.
+Both are young adults in their early twenties.
+The video starts with the color grade of <Picture 1>, cold blue-grey night light with warm firelight, and grows steadily warmer and brighter as the golden light rises, ending in the warm gold light of <Picture 2>, with soft highlight roll-off.
+
+summary:
+[keyframe completion + reference generation] An 8-second continuous power-up. Starting from <Picture 1>, the young man screams at the sky holding the unconscious young woman; the ground starts to tremble, gold lightning strikes down around them, his eyes flicker with gold light, gold electricity crawls down his arm and around his body, his black hair starts to rise, golden fire bursts up from the ground, an invisible shockwave blasts dust into the camera, his arms swell with power, and his hair turns gold as the golden fire surges up, arriving at <Picture 2>.
+
+retention_analysis:
+<Picture 1> (appears in [Shot 1]): partially_preserved - the first frame: preserve both of them, their pose, their clothes, the bridge, the arcade, the castle, the fires and the color; it changes step by step as described.
+<Picture 2> (appears in [Shot 1]): partially_preserved - the last frame at 00:07.900: his golden spiked hair, the golden fire, the gold lightning, the floating rocks, his raised fist, her lifted hair and the warm gold light.
+<Subject 1> (appears in [Shot 1]): fully_preserved - face, glasses and scar from the sheet, clothes as in <Picture 1>; take nothing from the sheet's layout, panels, white background or clean uniform.
+<Subject 2> (appears in [Shot 1]): fully_preserved - face and hair from the sheet, clothes as in <Picture 1>; take nothing from the sheet's layout, panels, white background or other outfits.
+
+detailed_description:
+[Shot 1] Begin directly from <Picture 1>, with the camera already moving at the very first frame. One continuous shot; the camera holds the framing of <Picture 1> with a very slow push-in and shakes as described. <Subject 2> stays limp against his shoulder with her eyes closed the whole time, held by his left arm.
+
+<Subject 1> screams up at the sky with his head thrown back, a long raw roar of grief and rage, his mouth wide open, the tendons of his neck straining, his right fist shaking on his knee.
+
+At 00:00.800 the ground begins to tremble: the camera starts to shake, small and fast, like the first moment of an earthquake; the pebbles and grit around them jitter and hop on the stones, dust shivers off the broken blocks, the puddles ripple, the flames of the small fires flatten and flicker. The trembling grows stronger second by second.
+
+At 00:01.600 the first bolts of gold lightning crack down out of the dark sky and strike the stones around them: one at screen-left, then one at screen-right at 00:01.900, each hitting the ground with a white-gold flash and a burst of sparks, lighting both of them gold for an instant.
+
+At 00:02.200 his eyes snap open, still raised to the sky, and flicker with gold light behind his glasses: they glow gold, go dark, glow gold again, blinking like a failing bulb, until 00:02.800.
+
+At 00:02.800 a thin, bright thread of gold electricity appears at his right shoulder and crawls fast down his arm, along his forearm, to his clenched fist, crackling over his knuckles, and vanishes at 00:03.200. Then more small arcs of gold electricity pop up at random spots around his body, each one brief and snapping: at his left shoulder at 00:03.400, across his right knee at 00:03.800, on the stones beside his boot at 00:04.100.
+
+At 00:03.600 his black hair begins to rise: the strands lift and stiffen, standing up from his head a little more each moment, as if pulled upward by a current.
+
+At 00:04.600 golden energy bursts up from the ground around them: a column of transparent golden fire rises straight up from the stones like heat, rippling the air, carrying glowing gold dust upward; the chunks of rubble around them lift off the ground and float upward, turning slowly; her long hair lifts upward in the rising wind. The light on everything turns warm gold from below.
+
+At 00:05.200 an invisible shockwave bursts outward from him: a wall of dust, grit and embers is blasted outward across the stones and slams straight into the camera, the camera jolting hard with it, the dust rushing past the lens and clearing.
+
+At 00:05.600 his body swells with power: his right arm rises with the fist clenched, the muscles of his arms and shoulders bulge against his torn sleeves, the veins stand out on his forearm and neck, his roar deepens.
+
+At 00:06.200 his hair turns gold: a bright golden color sweeps up through his hair from the roots to the tips, and the hair snaps up into stiff, sharp spikes like flames, glowing from within. The golden fire around them surges higher and roars upward, churning and burning, thick jagged bolts of gold lightning arc around them down to the stones, the floating rocks hang at different heights, and by 00:07.900 the scene matches <Picture 2> exactly, held to the last frame.
+
+overall_soundscape:
+His long, raw scream rising to a roar; a deep rumble growing under the ground, stones rattling and pebbles clicking; sharp cracks of lightning striking stone; the fizz and snap of electricity crawling and popping; a rising, rushing roar of energy; a heavy whump of the shockwave and a blast of wind and grit hitting the camera; then a huge, burning roar of golden fire and crackling lightning.
+
+non_diegetic_music:
+N/A

@@ -1,0 +1,34 @@
+=== B-ROLL: she reads on the train, seen from his seat opposite - 141 frames (5.875 s), no audio input ===
+Image to load: 1 = the keyframe (her reading by the train window).
+Her earrings in the keyframe are silver hoops, so the Malfoy sheet with bangs and hoops can be added as image 2 if the face drifts; then add the <Subject 1> sheet line and change the summary prefix to [keyframe completion + reference generation].
+
+Facial Realism: Create a photorealistic 6-second horizontal 16:9 cinematic video with an f/2.0 aperture look and shallow depth of field.
+
+subject_definitions:
+<Picture 1> is the opening keyframe of [Shot 1]: a medium shot inside an old wood-panelled train compartment, the young woman with long ash-blonde hair, side-swept bangs, silver hoop earrings and a black choker, in a black school robe with green lining over a grey V-neck sweater, a white shirt and a green-and-silver striped tie, sitting on a dark green tufted velvet seat with an open book in her hands, looking up toward the lens, a leather satchel hanging on the seat at screen-left, the train window at screen-right with her faint reflection and blurred trees and sunlight outside, warm sunlight falling across her.
+<Subject 1> is the young woman in <Picture 1>, a young adult in her early twenties: preserve her face, bangs, hair, earrings, choker and costume.
+The whole video keeps the color grade, contrast and saturation of <Picture 1> from the first frame to the last, with soft highlight roll-off.
+
+summary:
+[keyframe completion] A continuous 6-second dreamy shot, seen from the seat opposite her as if through his eyes. Starting from <Picture 1>, the camera trucks very slowly sideways from screen-right to screen-left while she reads on the gently swaying train; a soft breeze from the window lifts the page, she lays her free hand flat on it to keep it from turning, then lifts her eyes to the lens and smiles softly, as if at the person sitting across from her. Everything moves very slowly, softly, like a memory.
+
+retention_analysis:
+<Picture 1> (appears in [Shot 1]): partially_preserved - preserve her face, hair, earrings, choker, costume, the book, the velvet seat, the satchel, the wooden window, her reflection, the sunlight and the color; the viewpoint shifts gently with the truck.
+<Subject 1> (appears in [Shot 1]): fully_preserved - face, bangs, hair, earrings, choker and costume as in <Picture 1>.
+
+detailed_description:
+[Shot 1] Begin directly from <Picture 1>, with the camera already moving at the very first frame. The camera is at the eye height of someone sitting on the seat opposite her, and stays at that height, framing her from the waist up, her face and the book always in the frame.
+
+Every motion is very slow, soft and gentle, as in a dream. At the first frame her eyes are lifted toward the lens, as in <Picture 1>, with a calm, cool look. At 00:00.600 she lowers her eyes slowly to the book. At 00:01.000 a soft breeze from the window lifts the corner of the right-hand page, and it starts to rise slowly as if about to turn. At 00:01.400 her hand at screen-right lifts gently from the edge of the book and comes down slowly over the open pages, and by 00:02.300 her palm lies flat across the page, her fingers with dark nails spread softly over the paper, pressing it down so it does not turn; the page settles under her hand. She keeps her hand there for the rest of the shot.
+
+At 00:03.000 she slowly lifts her eyes from the page, and by 00:03.600 she looks straight into the lens, at the person sitting across from her. At 00:04.000 a soft, warm smile slowly spreads across her lips, her eyes softening, her head tilting very slightly toward screen-right, and she holds that gentle smile and that look into the lens until the last frame. She does not speak. She breathes slowly and calmly; a few loose strands of her hair stir very softly in the breeze from the window, the rest of her long hair resting over her shoulders as one connected mass.
+
+The train sways very gently and rhythmically, and she sways softly with it. The camera trucks sideways very slowly from screen-right to screen-left at one gentle, even speed, like a smooth slider, one continuous unbroken move from the very first frame to the last frame, so the window frame and her reflection drift slowly toward screen-right while she stays near the middle of the frame. Her face holds sharp focus throughout.
+
+Outside the window the blurred trees slide past, and warm sunlight flickers softly through them, dappled light and shadow drifting slowly across her face, her hair and the book. Fine dust motes float and glitter in the sunbeams, and a soft warm glow blooms around the highlights, a hazy, nostalgic, dreamlike atmosphere.
+
+overall_soundscape:
+A quiet, dreamy train compartment: the soft, steady, rhythmic clatter of the wheels on the rails, the gentle creak of the wooden panels as the carriage sways, a soft breeze from the window, the light flutter of the page and its soft rustle as her hand presses it down, and her calm breathing.
+
+non_diegetic_music:
+N/A

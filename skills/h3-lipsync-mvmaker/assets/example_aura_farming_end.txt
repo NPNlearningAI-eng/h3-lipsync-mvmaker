@@ -1,0 +1,39 @@
+=== FINALE v2 · BRIDGE S10 v2 (closing) · Aura farming: cool guys don't look at explosions - 124 frames (5.17 s), no audio input ===
+v3: both of them hold the pose of the keyframe like statues (blinks allowed); only their robes, hair and ties flow smoothly in the wind. The mushroom of fire behind them moves faster, at real speed, its cap spreading outward and rolling wider.
+Images to load, in this order: 1 = the final keyframe (the two of them in long black robes on the ruined bridge, low angle, the launcher upright against his right shoulder, the fire behind), 2 = the Harry sheet, 3 = the Malfoy sheet, 4 = the rocket launcher photo.
+
+Facial Realism: Create a photorealistic 5-second horizontal 16:9 cinematic video with an f/2.0 aperture look and shallow depth of field.
+
+subject_definitions:
+<Picture 1> is the opening keyframe of [Shot 1]: a low-angle shot on the ruined stone bridge at night, wet cracked paving, broken gothic balustrades at both sides and a tall carved stone pillar at the right edge; behind them a huge mushroom of fire and black smoke fills the sky, burning orange and red, castles burning on the hills at both sides, embers everywhere. The young man with messy black hair, round glasses and a thin scar on his forehead stands at screen-left in the full red-and-gold school uniform (white shirt, grey sweater with scarlet-and-gold trim, scarlet-and-gold striped tie, black trousers) under a long black open robe lined with scarlet; his right hand holds the rocket launcher upright against his right shoulder, the olive-green warhead pointing up beside his head, the wooden rear and the flared back end hanging down by his leg; his left arm is around the young woman; he looks at the camera with a calm half-smile. The young woman with long platinum-blonde hair stands close against his side at screen-right, her arms folded, in the full green-and-silver school uniform (white shirt, grey sweater with green-and-silver trim, green-and-silver striped tie, dark pleated skirt, black knee socks, black boots) under a long black open robe lined with green, a small cut on her cheek, a smug, sweet smile at the camera; both robes billow out to screen-left and screen-right and her long hair streams out to screen-right.
+<Subject 1> is the young man, defined by his character sheet, the second reference image, which shows this one person in several views: preserve his face, green eyes, messy black hair, round glasses and the thin lightning-shaped scar on his forehead; his clothes are as in <Picture 1>.
+<Subject 2> is the young woman, defined by her character sheet, the third reference image: preserve her face, eyes and long platinum-blonde hair; her clothes and the cut on her cheek are as in <Picture 1>.
+<Subject 3> is the rocket launcher, defined by the fourth reference image. There is exactly one launcher in this video.
+Both are young adults in their early twenties.
+The whole video keeps the color grade, contrast and saturation of <Picture 1>: hot orange and red firelight from behind, cool night light on their faces, with soft highlight roll-off.
+
+summary:
+[keyframe completion + reference generation] A 5-second heroic pose. Starting from <Picture 1>, the young man and the young woman hold their pose perfectly still, looking at the camera, cool and unbothered, blinking now and then, while their long robes, her long hair and their ties flow smoothly in the hot wind; behind them the mushroom of fire churns upward at full speed, its cap spreading outward and rolling wider across the sky.
+
+retention_analysis:
+<Picture 1> (appears in [Shot 1]): partially_preserved - preserve both of them, their faces, poses, uniforms and robes, the launcher, the fire, the smoke, the castles, the bridge, the pillar and the color; their bodies hold the pose; only the fire, the smoke, the robes, the hair, the ties, the embers and their eyelids move, as described.
+<Subject 1> (appears in [Shot 1]): fully_preserved - face, eyes, hair, glasses and scar from the sheet, clothes as in <Picture 1>; take nothing from the sheet's layout, panels or white background.
+<Subject 2> (appears in [Shot 1]): fully_preserved - face, eyes and hair from the sheet, clothes and cut as in <Picture 1>; take nothing from the sheet's layout, panels, white background or other outfits.
+<Subject 3> (appears in [Shot 1]): fully_preserved - the one launcher as in <Picture 1> and the fourth reference image.
+
+detailed_description:
+[Shot 1] Begin directly from <Picture 1>, with the camera already moving at the very first frame.
+
+<Subject 1> and <Subject 2> hold the pose of <Picture 1> perfectly still, like statues, from the first frame to the last: his feet planted, the launcher upright against his right shoulder in his right hand, his left arm around her, his calm half-smile, his eyes on the camera; she stands against his side with her arms folded, her chin slightly raised, her smug, sweet smile on the camera. Their bodies, heads, hands and faces stay fixed; the only movement in them is a slow blink now and then: he blinks at 00:01.800, she blinks at 00:03.000.
+
+The wind moves everything they wear: their long black robes billow and ripple outward in smooth, flowing waves, the scarlet and green linings flashing; her long platinum hair streams and flows out to screen-right in soft, continuous waves; his messy hair stirs in the wind; their ties lift and sway.
+
+Behind them the mushroom of fire moves fast, at full real speed: the column of flame churns and surges upward, feeding the cap, and the cap boils and spreads outward on both sides, rolling wider and wider across the sky, its edges curling over in waves of orange fire and black smoke, bright new bursts of fire flaring inside it; its glow pulses across their backs and rims their hair and shoulders in hot orange. Embers and ash stream across the frame on the wind, one glowing ember drifting past the lens near the end.
+
+The camera pushes in very slowly, low and looking up at them, at one even speed from the first frame to the last frame, their faces in sharp focus, the fire behind them softly out of focus.
+
+overall_soundscape:
+A huge, rolling roar of the fire behind them like continuous thunder, a deep whoosh of hot wind, the heavy flap of their robes, the crackle of embers drifting past.
+
+non_diegetic_music:
+N/A
