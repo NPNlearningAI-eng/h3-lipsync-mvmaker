@@ -63,7 +63,7 @@ Nhãn chứng cứ khi nói về một kỹ thuật: `user-verified` (user xác 
 6. **Ảnh neo cuối phải cùng bối cảnh với ảnh đầu**, nếu không H3 morph nền.
 7. **Arc > 120° hay đi sai phía.** Khóa vị trí máy ở 2 đến 3 mốc bằng "máy thấy phía nào của nhân vật", hoặc cắt shot.
 8. **Nhịp cơ thể tách khỏi lời hát.** Chỉ môi và hàm theo âm tiết; nhún/lắc theo phách đã đo, ghi mốc; cường độ theo cảm xúc đoạn.
-9. **Dấu câu trong `<d>` là chỗ nghỉ.** Chỉ đặt dấu chấm/phẩy ở chỗ audio thật sự nghỉ.
+9. **Dấu câu trong `<d>` là chỗ nghỉ.** Chỉ đặt dấu chấm/phẩy ở chỗ audio thật sự nghỉ. Mặc định chỉ dòng lời + câu "lips and jaw move in exact sync with the vocal of <Audio 1>"; tả khẩu hình từng chữ có mốc làm H3 hát lại thay vì copy audio, chỉ thêm khi miệng mở quá ít (file 02 mục 3).
 10. **Động tác tay không che miệng ở chữ đang hát**, mic để thấp hơn môi một chút.
 11. **VFX đẹp phải có sẵn trong keyframe** (confetti, pháo, ánh sáng đặc biệt): sửa ảnh trước, prompt chỉ viết "tiếp tục".
 12. **Một nhân vật một trang phục trong một clip**: hai keyframe khác váy là H3 đổi váy giữa chừng; bỏ bớt một keyframe thay vì mong H3 chọn.

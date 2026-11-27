@@ -5,6 +5,7 @@
 - Luôn: `with the camera already moving at the very first frame` (không có thì máy bắt đầu trễ vài chữ khi audio chạy ngay frame đầu, user-verified).
 - Một động tác máy là một câu: hướng + tốc độ + điểm tới + mốc dừng. `The camera pulls straight back at her eye level in one continuous unbroken move ... at 00:03.700, exactly on "băng", it arrives at the chest-up framing of <Picture 2> ... It holds that framing perfectly still from 00:03.700 until the cut.`
 - Không ghi điểm dừng thì máy tiếp tục chạy ở phần thừa cuối clip.
+- **Câu hát trữ tình / b-roll chậm: không cho máy dừng giữa câu.** Ghi mốc dừng + `holds perfectly still` thì H3 đi tới đích còn sớm hơn mốc rồi đứng yên, nửa sau câu thành cảnh chết (user-verified V1-3 MV Thanh xà). Viết: `keeps creeping forward at one constant, unhurried speed ... from the first frame all the way to the last frame, still moving at the last frame`, khung đích lỏng (ngực trở lên) để quãng đường ngắn → máy chậm.
 - Truck: `trucks very slowly sideways toward screen-right at one gentle, even speed`. Dolly theo người chạy: `moves straight backward at her exact running speed, keeping her centered and at the same size`.
 - Rack focus: `At the first frame the focus is on the wand ... At 00:03.000 the focus slides slowly back to his face, and by 00:03.600 his face is sharp and the wand is soft.`
 - Zoom: `the lens zooms out smoothly and steadily at one even speed until 00:02.700` (khác với dolly).
